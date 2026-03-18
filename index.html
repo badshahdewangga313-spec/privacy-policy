@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="泰行了 App 隐私政策 - Thai Travel App Privacy Policy">
+<title>隐私政策 · 泰行了</title>
+<style>
+  :root {
+    --teal: #17c1c1;
+    --blue: #1d94d1;
+    --dark: #1a1a2e;
+    --text: #2c2c2e;
+    --sub:  #636366;
+    --bg:   #f5f5f7;
+    --card: #ffffff;
+    --border: #e5e5ea;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    font-size: 16px;
+  }
+
+  /* 顶部导航 */
+  header {
+    background: linear-gradient(135deg, #3dd9c2 0%, #1d94d1 100%);
+    color: #fff;
+    padding: 52px 24px 44px;
+    text-align: center;
+  }
+  .app-icon {
+    width: 88px; height: 88px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.25);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 2.6rem;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+  }
+  header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 6px; }
+  header p  { font-size: .95rem; opacity: .88; }
+  .updated {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 14px;
+    background: rgba(255,255,255,.2);
+    border-radius: 20px;
+    font-size: .82rem;
+    font-weight: 600;
+  }
+
+  /* 语言切换 */
+  .lang-bar {
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    padding: 10px 24px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+  }
+  .lang-btn {
+    padding: 5px 16px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    font-size: .82rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: #fff;
+    color: var(--sub);
+    transition: .15s;
+  }
+  .lang-btn.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+
+  /* 主体 */
+  main {
+    max-width: 740px;
+    margin: 36px auto;
+    padding: 0 18px 60px;
+  }
+
+  /* 卡片 */
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    margin-bottom: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,.06);
+  }
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 22px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .card-icon {
+    width: 36px; height: 36px;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+  .card-header h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--dark);
+  }
+  .card-body { padding: 18px 22px; }
+  .card-body p { color: var(--sub); font-size: .92rem; margin-bottom: 10px; }
+  .card-body p:last-child { margin-bottom: 0; }
+
+  /* 权限行 */
+  .perm-list { list-style: none; }
+  .perm-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f2f2f7;
+    font-size: .9rem;
+  }
+  .perm-list li:last-child { border-bottom: none; }
+  .perm-icon {
+    width: 32px; height: 32px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: .95rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .perm-info strong { display: block; font-size: .9rem; color: var(--dark); margin-bottom: 2px; }
+  .perm-info span   { font-size: .82rem; color: var(--sub); line-height: 1.5; }
+
+  /* 数据类型标签 */
+  .data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+  }
+  .data-item {
+    background: #f5f5f7;
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .data-item .emoji { font-size: 1.2rem; flex-shrink: 0; }
+  .data-item strong { font-size: .84rem; display: block; color: var(--dark); }
+  .data-item span   { font-size: .78rem; color: var(--sub); }
+
+  /* 不收集标签 */
+  .no-collect {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: #e8f5e9;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-size: .88rem;
+    color: #2e7d32;
+    font-weight: 600;
+  }
+
+  /* 英文隐藏控制 */
+  .zh { display: block; }
+  .en { display: none; }
+
+  /* 联系区 */
+  .contact-box {
+    background: linear-gradient(135deg,#f0fdfc,#e3f2fd);
+    border: 1px solid #b2dfdb;
+    border-radius: 14px;
+    padding: 20px 22px;
+    text-align: center;
+    margin-top: 20px;
+  }
+  .contact-box h3 { font-size: .95rem; font-weight: 700; margin-bottom: 6px; }
+  .contact-box p  { font-size: .86rem; color: var(--sub); }
+
+  /* footer */
+  footer {
+    text-align: center;
+    padding: 28px;
+    font-size: .8rem;
+    color: var(--sub);
+    border-top: 1px solid var(--border);
+    background: #fff;
+  }
+</style>
+</head>
+<body>
+
+<!-- 顶部 -->
+<header>
+  <div class="app-icon">🇹🇭</div>
+  <h1 class="zh">隐私政策</h1>
+  <h1 class="en" style="display:none">Privacy Policy</h1>
+  <p class="zh">泰行了 · 泰国旅行随身助手</p>
+  <p class="en" style="display:none">Thai Travel App</p>
+  <div class="updated zh">最后更新：2025年3月</div>
+  <div class="updated en" style="display:none">Last updated: March 2025</div>
+</header>
+
+<!-- 语言切换 -->
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="setLang('zh')">中文</button>
+  <button class="lang-btn" onclick="setLang('en')">English</button>
+</div>
+
+<main>
+
+  <!-- 概述 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background:#e3f2fd">🔐</div>
+      <h2 class="zh">隐私承诺</h2>
+      <h2 class="en" style="display:none">Our Privacy Commitment</h2>
+    </div>
+    <div class="card-body">
+      <div class="no-collect">✅ <span class="zh">本应用不收集、不上传、不出售任何个人信息</span><span class="en" style="display:none">This app does not collect, upload, or sell any personal information</span></div>
+      <p class="zh">「泰行了」是一款专为泰国旅行设计的翻译助手。所有翻译功能使用 Apple 官方 Translation 框架在您的设备本地执行，图片识别使用 Apple Vision 框架本地处理。您的语音、文字、图片不会发送至任何外部服务器。</p>
+      <p class="en" style="display:none">"Thai Travel" is a translation assistant designed for Thailand trips. All translation is performed locally on your device using Apple's official Translation framework. Image recognition uses Apple Vision framework locally. Your voice, text, and photos are never sent to any external server.</p>
+    </div>
+  </div>
+
+  <!-- 权限说明 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background:#fff3e0">🔔</div>
+      <h2 class="zh">权限使用说明</h2>
+      <h2 class="en" style="display:none">Permission Usage</h2>
+    </div>
+    <div class="card-body" style="padding-top:8px;padding-bottom:8px">
+      <ul class="perm-list">
+        <li>
+          <div class="perm-icon" style="background:#e3f2fd">🎙️</div>
+          <div class="perm-info">
+            <strong class="zh">麦克风</strong>
+            <strong class="en" style="display:none">Microphone</strong>
+            <span class="zh">用于语音翻译和同声传译功能。录音数据仅在设备本地处理，不上传。<br>申请时机：首次点击麦克风按钮时。</span>
+            <span class="en" style="display:none">Used for voice translation and simultaneous interpretation. Audio is processed locally only, never uploaded. Requested when you first tap the mic button.</span>
+          </div>
+        </li>
+        <li>
+          <div class="perm-icon" style="background:#fff3e0">📷</div>
+          <div class="perm-info">
+            <strong class="zh">相机 / 相册</strong>
+            <strong class="en" style="display:none">Camera / Photo Library</strong>
+            <span class="zh">用于拍照翻译功能。图片由 Apple Vision 框架在设备本地进行文字识别（OCR），不上传至任何服务器。</span>
+            <span class="en" style="display:none">Used for photo translation. Images are processed on-device by Apple Vision framework for OCR. Photos are never uploaded to any server.</span>
+          </div>
+        </li>
+        <li>
+          <div class="perm-icon" style="background:#fce4ec">📍</div>
+          <div class="perm-info">
+            <strong class="zh">位置</strong>
+            <strong class="en" style="display:none">Location</strong>
+            <span class="zh">仅在用户主动触发 SOS 紧急求助时获取（需长按 2.5 秒 + 确认弹窗）。不进行后台定位或持续追踪。</span>
+            <span class="en" style="display:none">Only accessed when you manually trigger SOS (requires 2.5-second long press + confirmation). No background location tracking.</span>
+          </div>
+        </li>
+        <li>
+          <div class="perm-icon" style="background:#e8f5e9">👥</div>
+          <div class="perm-info">
+            <strong class="zh">联系人（可选）</strong>
+            <strong class="en" style="display:none">Contacts (Optional)</strong>
+            <span class="zh">可选功能，用于将用户设定的紧急联系人保存至系统通讯录。为纯本地操作，不读取或上传现有联系人数据。</span>
+            <span class="en" style="display:none">Optional feature, used to save your emergency contacts to the device phonebook. This is a local-only operation. Existing contacts are not read or uploaded.</span>
+          </div>
+        </li>
+        <li>
+          <div class="perm-icon" style="background:#f3e5f5">🗣️</div>
+          <div class="perm-info">
+            <strong class="zh">语音识别</strong>
+            <strong class="en" style="display:none">Speech Recognition</strong>
+            <span class="zh">用于将用户语音转换为文字，供翻译功能使用。申请时机：首次点击麦克风按钮时。</span>
+            <span class="en" style="display:none">Used to convert speech to text for translation. Requested when you first tap the mic button.</span>
+          </div>
+        </li>
+        <li>
+          <div class="perm-icon" style="background:#e8eaf6">🔔</div>
+          <div class="perm-info">
+            <strong class="zh">通知</strong>
+            <strong class="en" style="display:none">Notifications</strong>
+            <span class="zh">仅在用户主动开启"持续 SOS 求救模式"时申请，用于在发送位置更新时提醒用户。</span>
+            <span class="en" style="display:none">Only requested when you enable "Continuous SOS Mode", used to notify you about location update transmissions.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 数据说明 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background:#e8f5e9">📊</div>
+      <h2 class="zh">数据使用说明</h2>
+      <h2 class="en" style="display:none">Data Usage</h2>
+    </div>
+    <div class="card-body">
+      <div class="data-grid">
+        <div class="data-item">
+          <div class="emoji">🌐</div>
+          <div>
+            <strong class="zh">翻译功能</strong>
+            <strong class="en" style="display:none">Translation</strong>
+            <span class="zh">Apple Translation 框架，本地执行</span>
+            <span class="en" style="display:none">Apple Translation, on-device</span>
+          </div>
+        </div>
+        <div class="data-item">
+          <div class="emoji">📸</div>
+          <div>
+            <strong class="zh">图片识别</strong>
+            <strong class="en" style="display:none">Image OCR</strong>
+            <span class="zh">Apple Vision 框架，本地执行</span>
+            <span class="en" style="display:none">Apple Vision, on-device</span>
+          </div>
+        </div>
+        <div class="data-item">
+          <div class="emoji">💱</div>
+          <div>
+            <strong class="zh">汇率数据</strong>
+            <strong class="en" style="display:none">Exchange Rates</strong>
+            <span class="zh">jsDelivr 免费公开数据，无个人信息</span>
+            <span class="en" style="display:none">jsDelivr public data, no personal info</span>
+          </div>
+        </div>
+        <div class="data-item">
+          <div class="emoji">💳</div>
+          <div>
+            <strong class="zh">内购支付</strong>
+            <strong class="en" style="display:none">In-App Purchase</strong>
+            <span class="zh">由 Apple App Store 处理，我们不接触支付信息</span>
+            <span class="en" style="display:none">Handled by Apple App Store, we never access payment info</span>
+          </div>
+        </div>
+        <div class="data-item">
+          <div class="emoji">💾</div>
+          <div>
+            <strong class="zh">本地存储</strong>
+            <strong class="en" style="display:none">Local Storage</strong>
+            <span class="zh">设置和汇率缓存存储于设备 UserDefaults，不上传</span>
+            <span class="en" style="display:none">Settings & rate cache stored in device UserDefaults, never uploaded</span>
+          </div>
+        </div>
+        <div class="data-item">
+          <div class="emoji">🚫</div>
+          <div>
+            <strong class="zh">广告追踪</strong>
+            <strong class="en" style="display:none">Ad Tracking</strong>
+            <span class="zh">无广告，无追踪，无数据出售</span>
+            <span class="en" style="display:none">No ads, no tracking, no data sales</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Apple 数据处理 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background:#f5f5f7">🍎</div>
+      <h2 class="zh">Apple 平台数据处理</h2>
+      <h2 class="en" style="display:none">Apple Platform Data Processing</h2>
+    </div>
+    <div class="card-body">
+      <p class="zh">本应用使用以下 Apple 官方框架，这些框架的数据处理遵循 Apple 的隐私政策：</p>
+      <p class="en" style="display:none">This app uses the following Apple official frameworks. Data processing by these frameworks is governed by Apple's Privacy Policy:</p>
+      <p class="zh">• <strong>Apple Translation Framework</strong>（iOS 18+）— 所有文字翻译在设备本地执行<br>
+         • <strong>Apple Vision Framework</strong> — 图片文字识别（OCR）在设备本地执行<br>
+         • <strong>AVFoundation / Speech Framework</strong> — 语音识别在设备本地执行<br>
+         • <strong>StoreKit 2</strong> — 内购验证通过 Apple 服务器处理</p>
+      <p class="en" style="display:none">• <strong>Apple Translation Framework</strong> (iOS 18+) — All text translation runs on-device<br>
+         • <strong>Apple Vision Framework</strong> — Image OCR runs on-device<br>
+         • <strong>AVFoundation / Speech Framework</strong> — Voice recognition runs on-device<br>
+         • <strong>StoreKit 2</strong> — Purchase verification handled by Apple servers</p>
+    </div>
+  </div>
+
+  <!-- 儿童隐私 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background:#fff8e1">👶</div>
+      <h2 class="zh">儿童隐私</h2>
+      <h2 class="en" style="display:none">Children's Privacy</h2>
+    </div>
+    <div class="card-body">
+      <p class="zh">本应用不针对 13 岁以下儿童，也不会故意收集 13 岁以下用户的个人信息。</p>
+      <p class="en" style="display:none">This app is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
+    </div>
+  </div>
+
+  <!-- 第三方服务 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background:#e8f5e9">🔗</div>
+      <h2 class="zh">第三方服务</h2>
+      <h2 class="en" style="display:none">Third-Party Services</h2>
+    </div>
+    <div class="card-body">
+      <p class="zh"><strong>jsDelivr CDN</strong>（<a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" target="_blank" style="color:#0071e3">隐私政策</a>）— 仅用于获取汇率数据，请求中不包含任何个人信息。</p>
+      <p class="en" style="display:none"><strong>jsDelivr CDN</strong> (<a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" target="_blank" style="color:#0071e3">Privacy Policy</a>) — Used only to fetch exchange rate data. Requests contain no personal information.</p>
+      <p class="zh"><strong>Apple App Store</strong>（<a href="https://www.apple.com/legal/privacy/" target="_blank" style="color:#0071e3">隐私政策</a>）— 处理应用分发和内购支付。</p>
+      <p class="en" style="display:none"><strong>Apple App Store</strong> (<a href="https://www.apple.com/legal/privacy/" target="_blank" style="color:#0071e3">Privacy Policy</a>) — Handles app distribution and in-app purchases.</p>
+    </div>
+  </div>
+
+  <!-- 隐私政策变更 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background:#f3e5f5">📝</div>
+      <h2 class="zh">隐私政策变更</h2>
+      <h2 class="en" style="display:none">Changes to This Policy</h2>
+    </div>
+    <div class="card-body">
+      <p class="zh">如果我们对本隐私政策做出重大变更，将在此页面更新内容并修改"最后更新"日期。建议您定期查看本页面。</p>
+      <p class="en" style="display:none">If we make significant changes to this privacy policy, we will update this page and revise the "Last updated" date. We encourage you to review this page periodically.</p>
+    </div>
+  </div>
+
+  <!-- 联系我们 -->
+  <div class="contact-box">
+    <h3 class="zh">📬 联系我们</h3>
+    <h3 class="en" style="display:none">📬 Contact Us</h3>
+    <p class="zh" style="margin-top:8px">如有隐私相关问题，请通过 App Store 页面的"开发者网站"联系我们，或发送邮件至开发者邮箱。</p>
+    <p class="en" style="display:none" style="margin-top:8px">For privacy-related questions, please contact us via the developer website on the App Store page, or email the developer.</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="zh">© 2025 泰行了 · 保留所有权利 · <a href="#" style="color:#0071e3">隐私政策</a></div>
+  <div class="en" style="display:none">© 2025 Thai Travel · All rights reserved · <a href="#" style="color:#0071e3">Privacy Policy</a></div>
+</footer>
+
+<script>
+function setLang(lang) {
+  const isZh = lang === 'zh';
+  document.querySelectorAll('.zh').forEach(el => el.style.display = isZh ? '' : 'none');
+  document.querySelectorAll('.en').forEach(el => el.style.display = isZh ? 'none' : '');
+  document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+  document.querySelector('.lang-btn.' + (isZh ? 'active' : '') || '.lang-btn:last-child').classList.add('active');
+  // 更简单的实现
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.textContent.trim() === (isZh ? '中文' : 'English'));
+  });
+}
+// 根据浏览器语言自动切换
+if (navigator.language && !navigator.language.startsWith('zh')) {
+  setLang('en');
+}
+</script>
+</body>
+</html>
